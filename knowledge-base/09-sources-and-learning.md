@@ -1,0 +1,56 @@
+# 09 — Sources and Continuing Education
+
+Agents should prefer primary sources (agreements, program guidelines, official guild/film office pages), then reputable industry trade and vendor guides. Record the source and date whenever a fact enters a deliverable. Where fetched content was thin or only secondary sources were reachable, mark `[VERIFY]`.
+
+## Recommended sources
+| Area | Source | Use |
+|---|---|---|
+| Production accounting, payroll, scheduling, budgeting tools | **Entertainment Partners (EP) Academy** — https://www.ep.com/academy/ | Courses on production finance, management, and EP tools (the landing page lists "production finance, management, career or crew" courses; course catalog requires browsing in a browser — individual course contents were not retrievable by the agents) |
+| Producer-facing production finance training | **Behind The Budget** — https://behindthebudget.com/ | Paid, self-paced courses (priced in GBP; UK-based, so jurisdiction-specific details may differ from US practice). Course descriptions read 2026-10-29: *Cost Reports for Producers* (top sheet, detail sheet, forecast columns, actuals/commitments/EFC, red flags, weekly cost-report meetings); *Budgeting for Indie Film Producers* (how creative decisions shape the numbers, working with the line producer and accountant, checking a budget before sign-off, tracking movement against a locked budget); plus production cashiering courses. Course content itself is paywalled and was not read; the descriptions match the cost-report and budget-lock practice already in `02-budgeting-and-cost-control.md`. Best for the Showrunner, Line Producer, and Head of Accounting |
+| Filmmaking craft, gear, and industry news | **No Film School** — https://nofilmschool.com/ | General craft, workflow, gear, and trade-news reading. Only a sponsored blurb was retrievable from the homepage, and the category page tried returned 404, so no articles were ingested. Treat as background and idea-generation; **not** an authority for rates, deal terms, or legal/financial rules, and verify anything used in a budget elsewhere |
+| Payroll/rate sheets | EP, Cast & Crew, Wrapbook, Media Services, Greenslate (greenslate.com blog) | Current fringes, guild rate summaries |
+| Writers Guild | wga.org (MBA summaries) | WGA terms |
+| SAG-AFTRA | sagaftra.org contracts | Performer terms, low-budget agreements |
+| DGA | dga.org | Director/UPM/AD terms |
+| IATSE / Teamsters 399 | iatse.net, local sites, teamsters399.org | Crew agreements |
+| California incentive | film.ca.gov (Program 4.0 basics, guidelines, qualified expenditure charts) | Credit rates, rules, QE tagging |
+| Other incentive jurisdictions | Each state/provincial/national film office | Program rules, caps, applications |
+| Trade news | Variety, The Hollywood Reporter, Deadline, IndieWire, Screen Daily, TheWrap | Market conditions, deal flow, festival news |
+| Festivals/markets | Official festival and market sites | Dates, fees, rules |
+| Legal/standards | Entertainment attorney, CPA, insurance broker, completion guarantor | Authoritative advice (agents prepare questions) |
+| Documentary | IDA (International Documentary Association), Sundance Institute Documentary Fund, Doc Society, Center for Media & Social Impact fair-use best practices | Funding, fair use, ethics |
+| Production software | Movie Magic Budgeting/Scheduling, Showbiz, StudioBinder, Prism, Saturation.io | Budget, scheduling, tracking |
+| Editing/finishing platforms | avid.com (Media Composer), helpx.adobe.com (Premiere/Adobe app release notes), blackmagicdesign.com (DaVinci Resolve), vendor release notes for all others | Current versions, features, licensing; re-check before every recommendation |
+| AI in post | Vitrina blog (vendor-sourced, treat figures as claims), vendor documentation, guild AI provisions, buyer AI policies, US Copyright Office guidance | Capabilities and risk; verify rights and permissions separately |
+
+## Sources used to build this knowledge base (verification log)
+| Fact | Source | Verified | Notes |
+|---|---|---|---|
+| CA Program 4.0 term, 35% base rate, per-project cap $54M, $1M minimum spend, uplifts (+5% out-of-zone, +5% VFX, +10% local-hire wages, ~45% max stacked) | film.ca.gov "The Basics 4.0", CA Franchise Tax Board, Legislative Analyst's Office 2025-26 budget summary | 2026-11-16 | Re-verify base rates, per-project cap, indie cap, and allocation/lottery process in official guidelines before budgeting |
+| WGA 2026 MBA ratified (90.38% yes), term 2026-05-02–2030-05-01 | wga.org press release and ratification notice | 2026-11-16 | Confirmed directly; re-check specific minimums/step tables per category |
+| SAG-AFTRA 2026 TV/Theatrical ratified June 4 2026 (91.42% yes), term 2026-07-01–2030-06-30 | sagaftra.org ratification notice | 2026-11-16 | Confirmed directly; re-check specific minimums/fringe tables |
+| DGA 2026 Basic Agreement ratified June 25 2026, term 2026-07-01–2030-06-30, health contribution 11.25%→14%, AI provisions, episode-cap job protections | Trade coverage and DGA summaries | 2026-11-16 | Status now confirmed (previously unconfirmed on 2026-10-29); re-check exact terms at dga.org |
+| IATSE Basic Agreement / Teamsters 399 Black Book stable through 2027-07-31; +3.5% wage step effective Aug 2026; Teamsters 399 Commercial Agreements renegotiated for 2026–2029 | IATSE Basic Agreement summary, GreenSlate rate-update blog, AICP newsletter | 2026-11-16 | No open negotiation found; re-verify before any project whose schedule crosses the 2027-07-31 expiration |
+| Avid Media Composer 2026.8: PhraseFindAI Multicam Auto Cut, third-party shared-storage support, Content Core/MediaCentral integration, embedded Google Gemini AI panel, "Ready to Edit" agentic prep | Trade/vendor coverage (search summary); avid.com not directly re-read | 2026-11-16 | `[VERIFY]` directly on avid.com — data-handling/security implications of the embedded third-party AI panel need specific confirmation before use on secured projects |
+| DaVinci Resolve 21.2 (released 2026-11-04): Photo-page real-time collaboration, IntelliSearch speed gains, Krokodove toolset expansion, Gen-6 LUT, Apple XDR touchscreen support | Trade/vendor coverage (search summary); blackmagicdesign.com not directly re-read | 2026-11-16 | `[VERIFY]` directly at blackmagicdesign.com before relying on pricing/Studio-only gating |
+| Adobe Premiere 27.0 (Nov 2026): Color Mode full release, AI Assistant panel (beta), Generative Media Tool expanded to images/music/soundscapes, Separate Crosstalk audio, NVIDIA RTX (N1X) support | Trade/vendor coverage (search summary); helpx.adobe.com not directly re-read | 2026-11-16 | `[VERIFY]` directly on helpx.adobe.com what's-new page; confirm which features are plan-tier gated |
+| AI-in-post landscape, studio adoption claims (e.g., a major streamer citing generative AI use across hundreds of 2026 titles) | Trade coverage and vendor blogs (Vitrina and others) | 2026-11-16 | Studio-specific counts and savings percentages remain `[UNVERIFIED]` vendor/press claims; get your own quotes and tests |
+| *(Superseded 2026-12-08 by the market rows above and `06-marketing-and-distribution.md`.)* Film/streaming market conditions: studio-streamer consolidation (incl. a large theatrical/streaming M&A deal), fewer/more selective buyers for indie and mid-budget titles, ad-tier growth, theatrical indie recovery | Trade coverage summary (Variety/Deadline-style sources) | 2026-11-16 | Deal specifics, valuations, and market-size projections are `[UNVERIFIED]` secondary-source figures; confirm current deal terms and buyer appetite directly with a sales agent/producer's rep before pricing a project |
+| Paramount Skydance–WBD merger: DOJ and ~68 jurisdictions cleared; 12 state AGs' suit settled, court approved 2026-09-30, planned close 2026-10-06; at least 30 theatrical releases in years 1-2 and 32 in years 3-5, 45-day wide-release window | Variety (Sept 30 settlement approval; Nov 10 AFM piece reading it as completed); Paramount press release (Aug 14) | 2026-12-08 | Variety pieces read directly; actual closing date and order text not read. `[VERIFY]` against company filings |
+| Netflix reset: ~1,000 layoffs (~6%), content/film leadership replaced, Q3 slowest revenue growth in 3 years, 45-day+ theatrical windows on select titles, new film label led by De Luca/Abdy | Variety Q3 earnings coverage (search summary); Hollywood Reporter daily edition | 2026-12-08 | Search summaries only; `[VERIFY]` |
+| AFM 2026 / indie market: domestic box office $8.28B through Oct 28 (+20.8%), 68 wide releases through summer (−14% vs 2019), "binary" theatrical-or-nothing buyer sentiment, Toronto market launched | Variety AFM 2026 piece | 2026-12-08 | Read directly; box-office figures are Variety's citations of Box Office Mojo/Rentrak |
+| Sundance 2027 in Boulder, Jan 21-31, four main competitions expand to 12 films | Variety (July 2026) | 2026-12-08 | Search summary; `[VERIFY]` at sundance.org |
+| CFC awards 2026-10-07 (35 films, 28 indie, 180 days to start); FilmLA Q3: 4,171 shoot days (−4.8%), credit-backed 40.3% of scripted | FilmLA Q3 2026 release (via search) | 2026-12-08 | Search summary of the primary release; `[VERIFY]` at filmla.com / film.ca.gov |
+| Federal production incentive endorsed by President (Aug 2026); no enacted law | Variety, Straits Times (search summaries) | 2026-12-08 | `[UNVERIFIED]` — no bill text or rate confirmed |
+| AI legal landscape: Disney–OpenAI licensing deal (Jan 2026, reportedly >$1B), Supreme Court let stand "AI cannot be an author" ruling, studios v. Midjourney consolidated and pending | Law-firm blog and litigation tracker (search summaries) | 2026-12-08 | `[UNVERIFIED]` secondary sources; confirm with counsel. Not used in any budget |
+| Participation/backend definitions (first-dollar gross, AGR, net), indie waterfall order and commonly cited fee ranges, residuals as a cost of distribution | Marc Pariser ("Gross Participation vs. Net Profits in Hollywood"); BlockReel ("Recoupment Waterfall Explained"); WGA East documentary screenplay contract page and an entertainment-law WGA-signatory explainer (all via search summaries) | 2026-12-11 | `[UNVERIFIED]` secondary sources; ranges are deal-specific and not planning numbers. Verify with counsel and the guilds. See `12-backend-royalties-and-long-term-obligations.md` |
+| EP Academy | Landing page only | 2026-10-29 | Course catalog not retrievable by agent; not re-checked this pass |
+| Behind The Budget course scope | Public course description pages | 2026-10-29 | Paywalled content not read; UK-based provider; not re-checked this pass |
+| No Film School | Homepage only (sponsored blurb) | 2026-10-29 | No article content ingested; not re-checked this pass |
+
+## Learning plan for the team (ask the user to complete or supply materials)
+1. Production accounting fundamentals (chart of accounts, cost reports, POs, payroll, incentives) — EP Academy courses.
+2. Budgeting and scheduling software fluency.
+3. Current guild and union agreements for any signatory project.
+4. Incentive program guidelines for each target jurisdiction.
+5. Sample cost reports, top sheets, and waterfalls from the company's own past work (drop into `company/reference-materials/` to ground the agents in real numbers).
